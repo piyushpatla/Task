@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Rock Paper Scissors</h1>
+    <p class="subtitle">Choose your weapon</p>
+
+    <!-- Choices -->
+    <div class="choices">
+      <button class="card" onclick="playGame('Rock')">🪨<br>Rock</button>
+      <button class="card" onclick="playGame('Paper')">📄<br>Paper</button>
+      <button class="card" onclick="playGame('Scissors')">✂️<br>Scissors</button>
+    </div>
+
+    <!-- VS Section -->
+    <div class="vs-section">
+      <div class="circle" id="userChoice">?</div>
+      <span>VS</span>
+      <div class="circle" id="computerChoice">?</div>
+    </div>
+
+    <p class="message" id="result">Pick a move to begin!</p>
+
+    <!-- Score -->
+    <div class="score">
+      <div class="box">
+        <p>WINS</p>
+        <span class="green" id="wins">0</span>
+      </div>
+
+      <div class="box">
+        <p>LOSSES</p>
+        <span class="red" id="losses">0</span>
+      </div>
+
+      <div class="box">
+        <p>DRAWS</p>
+        <span class="yellow" id="draws">0</span>
+      </div>
+    </div>
+
+    <!-- Reset -->
+    <button class="reset" onclick="resetGame()">RESET GAME</button>
+  </div>
+
+  <script src="game.js"></script>
+
+</body>
+</html>
